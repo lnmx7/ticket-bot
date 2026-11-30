@@ -1,0 +1,17 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "description": "بوت تذاكر دعم فني لديسكورد: زر فتح تذكرة، استلام، إغلاق، وحفظ سجل المحادثة | Discord support ticket bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Dark Studio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0"
+  }
+}
