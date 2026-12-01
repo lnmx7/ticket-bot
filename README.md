@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/ticket-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/ticket_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `Tickets` `Support` `discord.js` `Dark Studio`
 
 ## 🚀 Setup
