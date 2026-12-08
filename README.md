@@ -2,7 +2,7 @@
 
 > A Discord support-ticket bot: open-ticket button with a reason form, a private channel per ticket, claim and confirm-to-close, and chat transcripts saved to a log channel and sent to the ticket owner.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/ticket-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/ticket_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/ticket-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/ticket_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت تذاكر دعم فني لديسكورد: زر لفتح التذكرة مع سبب، روم خاص لكل تذكرة، استلام وإغلاق بتأكيد، وحفظ سجل المحادثة في روم اللوق وبالخاص.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/ticket-bot/releases)
